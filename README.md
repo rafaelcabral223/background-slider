@@ -6,11 +6,11 @@
 | --------------------- | ------------------------------------- |
 | :sparkles: Name       | **Background Slider**                 |
 | :label: Technologies  | html, css, javascript                 |
-| :rocket: URL          |                          |
+| :rocket: URL          | https://backgroundimgslider.netlify.app|
 
 ## About
 
-This project is an interactive background slider built with vanilla JavaScript. Users can navigate through fullscreen images using left and right arrows while the page background updates to match the active slide.
+This project is an interactive background slider built with JavaScript. Users can navigate through fullscreen images using left and right arrows while the page background updates to match the active slide.
 
 ## Features
 
